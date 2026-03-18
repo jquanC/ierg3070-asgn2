@@ -1,3 +1,5 @@
+#include <stdio.h>
+int sum = 0;
 int add(int a, int b);
 int multiply(int a, int b);
 void print_result(int result);
